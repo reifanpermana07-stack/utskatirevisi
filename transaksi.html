@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Transaksi Pemesanan - Juragan Sapi Mantap</title>
+</head>
+<body bgcolor="#f4f4f4" text="#000000">
+
+    <table width="100%" border="1" cellpadding="10" cellspacing="0" bordercolor="#000000">
+        
+          <tr>
+    <td colspan="3" align="center" height="150" style="background-image: url('gambarsapi.jpg'); background-size: cover; background-position: center; background-repeat: no-repeat;">
+        <br>
+        <h1><font color="white" size="7" face="Arial">NUTRIFARM</font></h1>
+        <br>
+        <marquee direction="left" bgcolor="black"><b><font color="white">Detail Lengkap Spesifikasi Sapi Unggulan Kami!</font></b></marquee>
+    </td>
+</tr>
+
+        <tr>
+            <td colspan="3" align="center" bgcolor="DarkSeaGreen">
+                <b>
+                    <a href="index.html"><font color="White">Katalog Produk</font></a> | 
+                    <a href="detail.html"><font color="White">Detail Produk</font></a> | 
+                    <a href="transaksi.html"><font color="White">Transaksi / Reservasi</font></a> | 
+                    <a href="kontak.html"><font color="White">Kontak Kami</font></a> | 
+                    <a href="tentang.html"><font color="White">Tentang Perusahaan</font></a>
+                </b>
+            </td>
+
+        <tr>
+            <td width="20%" valign="top" bgcolor="#E6F2E6">
+                <h3>Petunjuk Transaksi</h3>
+                <p>1. Isi data identitas diri.</p>
+                <p>2. Pilih jenis sapi dan jumlah.</p>
+                <p>3. Pilih metode pembayaran.</p>
+                <p>4. Klik submit form untuk memproses reservasi.</p>
+            </td>
+
+            <td width="60%" valign="top" bgcolor="#FFFFFF">
+                <h2>Formulir Pemesanan Sapi</h2>
+                <hr>
+                
+                <form action="index.html" method="get" onsubmit="alert('Terimakasih,Pesanan anda akan diproses!');"> 
+                    <table width="100%" border="0" cellpadding="5" cellspacing="0">
+                        <tr>
+                            <td width="30%"><b>Nama Lengkap Pembeli</b></td>
+                            <td>: <input type="text" name="nama" size="30" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Nomor WhatsApp / HP</b></td>
+                            <td>: <input type="tel" name="nohp" size="20" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Alamat Pengiriman Sapi</b></td>
+                            <td>: <textarea name="alamat" rows="4" cols="40" required></textarea></td>
+                        </tr>
+                        <tr>
+                            <td><b>Pilih Jenis Sapi</b></td>
+                            <td>: 
+                                <select name="jenis_sapi">
+                                    <option value="limosin">Sapi Limosin - Rp 25.000.000</option>
+                                    <option value="simmental">Sapi Simmental - Rp 30.000.000</option>
+                                    <option value="brahman">Sapi Brahman - Rp 22.000.000</option>
+                                    <option value="bali">Sapi Bali - Rp 16.000.000</option>
+                                    <option value="PO">Sapi PO - Rp 19.500.000</option>
+                                    <option value="Madura">Sapi Madura - Rp 18.000.000</option>
+                                    <option value="(Pedet) Limosin">Anakan (Pedet) Limosin - Rp 12.000.000</option>
+                                    <option value="(Pedet) Simmental">Anakan (Pedet) Simmental - Rp 13.000.000</option>
+                                    <option value="Wagyu ">Sapi Wagyu Lokal 700kg - Rp 45.000.000</option>
+                                </select>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Jumlah Pesanan (Ekor)</b></td>
+                            <td>: <input type="number" name="qty" min="1" value="1" size="5"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Metode Pembayaran</b></td>
+                            <td>: 
+                                <input type="radio" name="pembayaran" value="transfer" checked> Transfer Bank (BCA/Mandiri)<br>
+                                &nbsp;&nbsp;<input type="radio" name="pembayaran" value="cod"> Cash on Delivery (Bayar di Tempat)<br>
+                                &nbsp;&nbsp;<input type="radio" name="pembayaran" value="titip"> DP 30% Sisanya Saat Sapi Dikirim
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><b>Tanggal Pengiriman</b></td>
+                            <td>: <input type="date" name="tgl_kirim"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Catatan Tambahan</b></td>
+                            <td>: <input type="checkbox" name="periksa" value="sehat" checked> Minta surat keterangan sehat dinas peternakan</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td><br>
+                                <input type="submit" value="Kirim & Proses Pemesanan"> 
+                                <input type="reset" value="Kosongkan Form">
+                            </td>
+                        </tr>
+                    </table>
+                </form>
+
+            </td>
+
+            <td width="20%" valign="top" bgcolor="#E6F2E6" align="center">
+                <h3>Promo Bulan Ini!</h3>
+                <a href="kontak.html">
+                    <img src="promo.jpg"  width="200" height="300" border="0" alt="Promo Pakan">
+                </a>
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="3" align="center" bgcolor="black" height="50">
+                <i><font color="White">&copy; 2026 Nutrifarm - Ujian Tengah Semester KATI</font></i>
+            </td>
+        </tr>
+
+    </table>
+
+</body>
+</html>
